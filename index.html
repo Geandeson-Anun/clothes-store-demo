@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bella Moda | Boutique Feminina VIP em Salvador</title>
+  
+  <!-- Tipografia & Ícones -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Estilo Externo -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- NAVBAR COM HAMBÚRGUER MOBILE -->
+  <nav class="navbar">
+    <a href="#" class="logo">BELLA<span>MODA</span></a>
+    
+    <!-- Botão Hambúrguer (Aparece no Tablet e Mobile) -->
+    <button class="menu-toggle" id="menuToggle" aria-label="Abrir Menu">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#espaco">A Boutique</a></li>
+      <li><a href="#atendimento">Atendimento VIP</a></li>
+      <li><a href="#colecao">Coleção</a></li>
+      <li><a href="#faq">Dúvidas</a></li>
+      <li><a href="#politicas">Políticas</a></li>
+      <li><a href="#localizacao">Loja Física</a></li>
+      <!-- Botão CTA dentro do menu no mobile -->
+      <li class="mobile-cta">
+        <a href="https://wa.me/5500000000000" target="_blank" class="btn-nav">
+          <i class="fa-brands fa-whatsapp"></i> Agendar Visita
+        </a>
+      </li>
+    </ul>
+
+    <!-- Botão CTA visível apenas no Desktop -->
+    <a href="https://wa.me/5500000000000" target="_blank" class="btn-nav desktop-only">
+      <i class="fa-brands fa-whatsapp"></i> Agendar Visita
+    </a>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-grid">
+        <div class="hero-text">
+          <div class="badge-hero">
+            <i class="fa-solid fa-gem"></i> BOUTIQUE EXCLUSIVA EM SALVADOR
+          </div>
+          <h1 class="hero-title">A elegância que você veste, o <span>luxo</span> que você sente.</h1>
+          <p class="hero-subtitle">Curadoria exclusiva de moda feminina de alta costura, alfaiataria e vestidos de festa. Viva uma experiência de compra privativa com atendimento personalizado.</p>
+          <div class="hero-buttons">
+            <a href="https://wa.me/5500000000000" target="_blank" class="btn-primary">
+              <i class="fa-brands fa-whatsapp"></i> Chamar no WhatsApp
+            </a>
+            <a href="#localizacao" class="btn-secondary">
+              <i class="fa-solid fa-location-dot"></i> Como Chegar
+            </a>
+          </div>
+        </div>
+        
+        <div class="hero-image-wrapper">
+          <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?q=80&w=1000&auto=format&fit=crop" alt="Coleção Bella Moda" class="hero-img">
+          <div class="hero-floating-card">
+            <i class="fa-solid fa-champagne-glasses"></i>
+            <div>
+              <strong style="display:block; font-size:1rem;">Provador VIP Reservado</strong>
+              <small style="color: var(--color-ivory-muted);">Com café gourmet & espumante</small>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE / FAIXA DE ROLAGEM CONTINUA (LOGO ABAIXO DO HERO) -->
+  <div class="hero-marquee">
+    <div class="marquee-track-text">
+      <span>✦ ATENDIMENTO VIP COM HORA MARCADA</span>
+      <span>✦ ALTA COSTURA & ALFAIATARIA</span>
+      <span>✦ PROVADOR RESERVADO COM ESPUMANTE</span>
+      <span>✦ MALA CONDICIONAL EM SALVADOR</span>
+      <span>✦ AJUSTES DE ALFAIATARIA CORTESIA</span>
+      <!-- Repetição para o loop infinito sem falhas -->
+      <span>✦ ATENDIMENTO VIP COM HORA MARCADA</span>
+      <span>✦ ALTA COSTURA & ALFAIATARIA</span>
+      <span>✦ PROVADOR RESERVADO COM ESPUMANTE</span>
+      <span>✦ MALA CONDICIONAL EM SALVADOR</span>
+      <span>✦ AJUSTES DE ALFAIATARIA CORTESIA</span>
+    </div>
+  </div>
+
+  <!-- A BOUTIQUE POR DENTRO (ESPAÇO FÍSICO / TOUR) -->
+  <section class="vip-section" id="espaco" style="background-color: var(--color-gray-bg);">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-subtitle">Conceito & Arquitetura</p>
+        <h2 class="section-title">Conheça Nossos Ambientes</h2>
+      </div>
+
+      <div class="insta-grid">
+        <div class="media-card">
+          <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?q=80&w=600&auto=format&fit=crop" alt="Salão Principal" class="media-card__img" loading="lazy">
+          <div class="media-card__body">
+            <h3>Salão Principal</h3>
+            <p>Ambiente climatizado, iluminação natural e curadoria disposta por paleta de cores.</p>
+          </div>
+        </div>
+
+        <div class="media-card">
+          <img src="https://images.unsplash.com/photo-1567401893414-76b7b1e5a7a5?q=80&w=600&auto=format&fit=crop" alt="Provadores VIP" class="media-card__img" loading="lazy">
+          <div class="media-card__body">
+            <h3>Suítes de Provador</h3>
+            <p>Espaços amplos com espelhos 360°, iluminação ajustável e total privacidade.</p>
+          </div>
+        </div>
+
+        <div class="media-card">
+          <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=600&auto=format&fit=crop" alt="Lounge & Drinks" class="media-card__img" loading="lazy">
+          <div class="media-card__body">
+            <h3>Lounge & Bar</h3>
+            <p>Desfrute de nosso menu de cafés especiais, drinques e espumante cortesia.</p>
+          </div>
+        </div>
+
+        <div class="media-card">
+          <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=600&auto=format&fit=crop" alt="Atendimento Particular" class="media-card__img" loading="lazy">
+          <div class="media-card__body">
+            <h3>Consultoria de Imagem</h3>
+            <p>Estilistas à disposição para montar composições completas para o seu biotipo.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ATENDIMENTO VIP (PASSO A PASSO) -->
+  <section class="vip-section" id="atendimento">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-subtitle">Experiência Exclusiva</p>
+        <h2 class="section-title">Como Funciona Nosso Atendimento</h2>
+      </div>
+
+      <div class="vip-grid">
+        <div class="vip-card">
+          <span class="step-number">01</span>
+          <div class="vip-icon"><i class="fa-solid fa-comments"></i></div>
+          <h3>1. Consultoria Inicial</h3>
+          <p>Você conversa diretamente com nossas personal stylists via WhatsApp para alinhar seu estilo, tamanho e ocasião.</p>
+        </div>
+
+        <div class="vip-card">
+          <span class="step-number">02</span>
+          <div class="vip-icon"><i class="fa-solid fa-store"></i></div>
+          <h3>2. Provador Reservado</h3>
+          <p>Agende seu horário e tenha nosso espaço reservado exclusivamente para você, com araras pré-selecionadas.</p>
+        </div>
+
+        <div class="vip-card">
+          <span class="step-number">03</span>
+          <div class="vip-icon"><i class="fa-solid fa-box-open"></i></div>
+          <h3>3. Mala Condicional</h3>
+          <p>Prefere provar em casa? Entregamos a "Mala VIP Bella Moda" diretamente na sua residência com total segurança.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTAQUES DA COLEÇÃO -->
+  <section class="vip-section" id="colecao" style="background-color: var(--color-gray-bg);">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-subtitle">Curadoria da Temporada</p>
+        <h2 class="section-title">Destaques da Nossa Coleção</h2>
+      </div>
+
+      <div class="insta-grid">
+        <div class="media-card">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=600&auto=format&fit=crop" alt="Alfaiataria" class="media-card__img media-card__img--tall" loading="lazy">
+          <div class="media-card__body">
+            <h3>Alfaiataria Premium</h3>
+            <p>Conjuntos leves em linho e seda para o dia a dia e eventos formais.</p>
+          </div>
+        </div>
+
+        <div class="media-card">
+          <img src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?q=80&w=600&auto=format&fit=crop" alt="Vestidos de Festa" class="media-card__img media-card__img--tall" loading="lazy">
+          <div class="media-card__body">
+            <h3>Vestidos de Festa</h3>
+            <p>Modelagens fluidas e marcantes para casamentos e formaturas.</p>
+          </div>
+        </div>
+
+        <div class="media-card">
+          <img src="https://images.unsplash.com/photo-1554412933-514a83d2f3c8?q=80&w=600&auto=format&fit=crop" alt="Casual Chique" class="media-card__img media-card__img--tall" loading="lazy">
+          <div class="media-card__body">
+            <h3>Casual Chique</h3>
+            <p>Peças versáteis que transitam perfeitamente do trabalho ao happy hour.</p>
+          </div>
+        </div>
+
+        <div class="media-card">
+          <img src="https://images.unsplash.com/photo-1509631179647-0177331693ae?q=80&w=600&auto=format&fit=crop" alt="Acessórios VIP" class="media-card__img media-card__img--tall" loading="lazy">
+          <div class="media-card__body">
+            <h3>Acessórios Finos</h3>
+            <p>Bolsas, cintos e joias folheadas para arrematar seu look.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DEPOIMENTOS -->
+  <section class="vip-section" id="depoimentos">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-subtitle">O Que Dizem Nossas Clientes</p>
+        <h2 class="section-title">Experiências Reais</h2>
+      </div>
+
+      <div class="vip-grid">
+        <div class="vip-card testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-quote">"O atendimento com hora marcada é maravilhoso. Fui super bem recebida com um café incrível e encontrei o vestido perfeito para o casamento da minha irmã!"</p>
+          <strong class="testimonial-author">— Camila S.</strong>
+          <small class="testimonial-role">Cliente VIP em Salvador</small>
+        </div>
+
+        <div class="vip-card testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-quote">"A Mala Condicional salva minha rotina corrida! As estilistas escolhem peças que combinam perfeitamente com meu estilo sem eu precisar sair de casa."</p>
+          <strong class="testimonial-author">— Juliana M.</strong>
+          <small class="testimonial-role">Cliente VIP em Salvador</small>
+        </div>
+
+        <div class="vip-card testimonial-card">
+          <div class="testimonial-stars">
+            <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+          </div>
+          <p class="testimonial-quote">"Qualidade indiscutível das peças e caimento impecável. As roupas de alfaiataria parecem ter sido feitas sob medida para mim."</p>
+          <strong class="testimonial-author">— Patricia R.</strong>
+          <small class="testimonial-role">Cliente VIP em Salvador</small>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ (PERGUNTAS FREQUENTES) -->
+  <section class="vip-section" id="faq" style="background-color: var(--color-gray-bg);">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-subtitle">Tire Suas Dúvidas</p>
+        <h2 class="section-title">Perguntas Frequentes</h2>
+      </div>
+
+      <div style="max-width: 800px; margin: 0 auto; display: flex; flex-direction: column; gap: 16px;">
+        <details class="vip-card faq-card">
+          <summary class="faq-card__summary">
+            Preciso agendar horário para visitar a loja física?
+            <i class="fa-solid fa-chevron-down faq-card__icon"></i>
+          </summary>
+          <p class="faq-card__answer">
+            Não é obrigatório, mas recomendamos fortemente o agendamento prévio caso deseje o uso exclusivo de uma das nossas suítes de provador com acompanhamento de uma Personal Stylist dedicada.
+          </p>
+        </details>
+
+        <details class="vip-card faq-card">
+          <summary class="faq-card__summary">
+            Como funciona o serviço de Mala Condicional em casa?
+            <i class="fa-solid fa-chevron-down faq-card__icon"></i>
+          </summary>
+          <p class="faq-card__answer">
+            Após uma breve conversa no WhatsApp para entender seus gostos e tamanhos, montamos uma seleção de até 10 peças e entregamos na sua residência em Salvador. Você tem até 24 horas para provar com calma e ficar apenas com o que amar.
+          </p>
+        </details>
+
+        <details class="vip-card faq-card">
+          <summary class="faq-card__summary">
+            Quais são as formas de pagamento aceitas?
+            <i class="fa-solid fa-chevron-down faq-card__icon"></i>
+          </summary>
+          <p class="faq-card__answer">
+            Aceitamos cartões de crédito em até 6x sem juros, Pix com 5% de desconto e pagamento faturado no momento da devolução da Mala Condicional.
+          </p>
+        </details>
+
+        <details class="vip-card faq-card">
+          <summary class="faq-card__summary">
+            A loja faz ajustes nas peças compradas?
+            <i class="fa-solid fa-chevron-down faq-card__icon"></i>
+          </summary>
+          <p class="faq-card__answer">
+            Sim! Oferecemos serviço de alfaiataria e ajuste fino cortesia para todas as peças adquiridas no atendimento presencial da nossa boutique.
+          </p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- POLÍTICAS DE TROCA E GARANTIA -->
+  <section class="vip-section" id="politicas">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-subtitle">Transparência & Respeito</p>
+        <h2 class="section-title">Políticas de Troca e Devolução</h2>
+      </div>
+
+      <div class="vip-grid">
+        <div class="vip-card">
+          <div class="vip-icon"><i class="fa-solid fa-rotate-left"></i></div>
+          <h3>Troca Sem Complicação</h3>
+          <p>Você tem até <strong>30 dias corridos</strong> após a compra para realizar a troca de qualquer peça, seja na loja física ou via motoboy, desde que mantida com a etiqueta original.</p>
+        </div>
+
+        <div class="vip-card">
+          <div class="vip-icon"><i class="fa-solid fa-shield-halved"></i></div>
+          <h3>Garantia de Fabricação</h3>
+          <p>Todas as nossas peças passam por um rigoroso controle de qualidade. Garantimos até <strong>90 dias de cobertura</strong> contra eventuais defeitos de costura ou tecido.</p>
+        </div>
+
+        <div class="vip-card">
+          <div class="vip-icon"><i class="fa-solid fa-truck-fast"></i></div>
+          <h3>Devoluções (Delivery)</h3>
+          <p>Para compras ou malas condicionais entregues em casa, a devolução ou cancelamento pode ser feito em até <strong>7 dias úteis</strong> com reembolso 100% integral do valor.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM FEED (LAYOUT EM MOSAICO DE 3 CARDS) -->
+  <section class="instagram-section" id="instagram">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-subtitle">@bellamoda.boutique</p>
+        <h2 class="section-title">Acompanhe Nosso Feed</h2>
+      </div>
+
+      <!-- Mosaico com 3 Cards em proporções diferentes -->
+      <div class="insta-mosaic">
+        <!-- Card Destaque (Estilo Reels / Galeria) -->
+        <div class="insta-card-featured">
+          <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=800&auto=format&fit=crop" alt="Look Instagram Destaque" loading="lazy">
+          <span class="type-badge"><i class="fa-solid fa-play"></i> REELS</span>
+          <div class="insta-overlay">
+            <i class="fa-brands fa-instagram"></i>
+            <span>Ver Bastidores no Instagram</span>
+          </div>
+        </div>
+
+        <!-- Card Lateral Superior -->
+        <div class="insta-card-side">
+          <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=600&auto=format&fit=crop" alt="Look Instagram 2" loading="lazy">
+          <div class="insta-overlay">
+            <i class="fa-brands fa-instagram"></i>
+            <span>Ver Look no Instagram</span>
+          </div>
+        </div>
+
+        <!-- Card Lateral Inferior -->
+        <div class="insta-card-side">
+          <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=600&auto=format&fit=crop" alt="Look Instagram 3" loading="lazy">
+          <div class="insta-overlay">
+            <i class="fa-brands fa-instagram"></i>
+            <span>Ver Look no Instagram</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="insta-cta" style="text-align: center; margin-top: 32px;">
+        <a href="https://instagram.com" target="_blank" class="btn-primary">
+          <i class="fa-brands fa-instagram"></i> Seguir @bellamoda no Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- LOCALIZAÇÃO & MAPA INTERATIVO -->
+  <section class="location-section" id="localizacao">
+    <div class="container">
+      <div class="location-wrapper">
+        <div class="location-info">
+          <p class="section-subtitle">Venha nos Visitar</p>
+          <h2>Nossa Loja Física</h2>
+          
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-location-dot"></i></div>
+            <div class="info-text">
+              <h4>Endereço</h4>
+              <p>Av. Sete de Setembro, 1500 - Corredor da Vitória, Salvador - BA</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-clock"></i></div>
+            <div class="info-text">
+              <h4>Horário de Funcionamento</h4>
+              <p>Segunda a Sexta: 09h às 19h<br>Sábado: 09h às 15h</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon"><i class="fa-solid fa-square-parking"></i></div>
+            <div class="info-text">
+              <h4>Comodidades</h4>
+              <p>Estacionamento privativo com manobrista gratuito no local.</p>
+            </div>
+          </div>
+
+          <a href="https://maps.google.com" target="_blank" class="btn-primary" style="margin-top: 12px; text-align:center;">
+            <i class="fa-solid fa-route"></i> Abrir no Waze / Google Maps
+          </a>
+        </div>
+
+        <div class="map-container">
+          <iframe 
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15551.688329606553!2d-38.5262791!3d-12.9800045!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x716038318622ebf%3A0xb35a0937a091be0f!2sCorredor%20da%20Vit%C3%B3ria%2C%20Salvador%20-%20BA!5e0!3m2!1spt-BR!2sbr!4v1700000000000!5m2!1spt-BR!2sbr" 
+            allowfullscreen="" 
+            loading="lazy" 
+            referrerpolicy="no-referrer-when-downgrade">
+          </iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="logo">BELLA<span>MODA</span></a>
+          <p>Sua boutique de moda feminina de luxo em Salvador. Peças exclusivas, atendimento personalizado e elegância atemporal.</p>
+        </div>
+
+        <div class="footer-links">
+          <h4>Navegação</h4>
+          <ul>
+            <li><a href="#espaco">A Boutique</a></li>
+            <li><a href="#atendimento">Atendimento VIP</a></li>
+            <li><a href="#colecao">Coleção</a></li>
+            <li><a href="#faq">FAQ</a></li>
+            <li><a href="#politicas">Políticas de Troca</a></li>
+            <li><a href="#localizacao">Loja Física</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Contato</h4>
+          <ul>
+            <li><a href="tel:+5571999999999"><i class="fa-solid fa-phone"></i> (71) 99999-9999</a></li>
+            <li><a href="mailto:contato@bellamoda.com.br"><i class="fa-solid fa-envelope"></i> contato@bellamoda.com.br</a></li>
+            <li><a href="#"><i class="fa-solid fa-location-dot"></i> Salvador, Bahia</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Bella Moda Boutique. Todos os direitos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão flutuante de WhatsApp — sempre visível, independente de scroll ou menu -->
+  <a href="https://wa.me/5500000000000" target="_blank" class="whatsapp-float" aria-label="Falar no WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <!-- Script JS do Projeto -->
+  <script src="script.js" defer></script>
+</body>
+</html>
