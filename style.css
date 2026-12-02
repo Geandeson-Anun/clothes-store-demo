@@ -578,6 +578,10 @@ footer {
   margin-bottom: 40px;
 }
 
+.footer-grid > div {
+  min-width: 0;
+}
+
 .footer-brand p {
   margin-top: 16px;
   font-size: 0.9rem;
@@ -602,6 +606,7 @@ footer {
   color: var(--color-ivory-muted);
   text-decoration: none;
   font-size: 0.9rem;
+  overflow-wrap: anywhere;
   transition: color 0.3s;
 }
 
@@ -947,7 +952,7 @@ img {
 
   /* --- SEÇÃO LOCALIZAÇÃO & FOOTER --- */
   .location-wrapper,
-  .footer-content {
+  .footer-grid {
     flex-direction: column !important;
     grid-template-columns: 1fr !important;
     gap: 24px;
